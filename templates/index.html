@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Bagade | Python Portfolio</title>
+
+   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <a href="#" class="logo"><div class="hero-text">
+   <span> Hi i am Aman Bagade</span>
+</div>
+</a>
+
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+    <a href="https://github.com/Amanbagde2003" target="_blank">
+    <button class="visit-btn">Visit GitHub</button>
+</a>
+ <a href="https://www.linkedin.com/in/aman-bagade-xxxxxx" target="_blank">
+    <button class="visit-btn">Visit LinkedIn</button>
+</a>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <div class="about-container">
+
+        <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Profile">
+
+        <div class="info-box">
+            <h3>Hi, I'm</h3>
+            <h1>Aman Bagade</h1>
+            <span>Python Developer | Data Science & AI | Web Developer</span>
+            <p>
+                 Computer Science Engineer with a strong foundation in Python programming, Flask-based backend
+development, and data science. Passionate about building scalable applications and extracting actionable insights
+from data using analytical and machine learning techniques. Seeking entry-level roles in Python development and
+data science
+            </p>
+
+            <div class="btn-group">
+                <a href="{{ url_for('static', filename='../static/resume.pdf') }}" download class="btn">Download CV</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+
+            <div class="social">
+                <a href="https://github.com/Amanbagde2003" target="_blank" aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/aman-bagde-er2003" target="_blank" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin"></i>
+</a>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-info">
+        <div class="grid">
+            <div class="grid-card"><span>Python</span><p>Flask, Pandas</p></div>
+            <div class="grid-card"><span>JavaScript</span><p>Web Dev</p></div>
+            <div class="grid-card"><span>MERN</span><p>Basics</p></div>
+            <div class="grid-card"><span>Frontend</span><p>HTML & CSS</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="experience-info">
+        <div class="grid">
+            <div class="grid-card"><span>Python Backend</span><p>Flask & APIs</p></div>
+            <div class="grid-card"><span>Data Science</span><p>Pandas & NumPy</p></div>
+            <div class="grid-card"><span>SQL</span><p>Database Queries</p></div>
+            <div class="grid-card"><span>Frontend</span><p>HTML, CSS, JS</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-info">
+        <div class="grid">
+            {% for project in projects %}
+            <div class="grid-card">
+                <span>{{ project.title }}</span>
+                <p>{{ project.description }}</p>
+                <a href="{{ project.github }}" target="_blank">GitHub</a>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: <a href="mailto:amanbagde2003@gmail.com">amanbagde2003@gmail.com</a></p>
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

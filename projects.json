@@ -1,0 +1,17 @@
+[
+  {
+    "title": "AI Learning Assistant",
+    "description": "AI-powered tutoring system using Python and Flask.",
+    "github": "https://github.com/yourusername/ai-learning-assistant"
+  },
+  {
+    "title": "Data Analysis Dashboard",
+    "description": "Data visualization using Pandas and Matplotlib.",
+    "github": "https://github.com/yourusername/data-dashboard"
+  },
+  {
+    "title": "Expense Tracker",
+    "description": "Expense tracking web app built with Flask.",
+    "github": "https://github.com/yourusername/expense-tracker"
+  }
+]
